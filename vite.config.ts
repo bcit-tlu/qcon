@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => {
   const compact = mode === "compact";
   return {
     plugins: [react(), ...(compact ? [viteSingleFile()] : [])],
-    base: compact ? "./" : (process.env.VITE_BASE ?? "/"),
+    base: process.env.VITE_BASE ?? "./",
     define: {
       __APP_VERSION__: JSON.stringify(version),
     },
