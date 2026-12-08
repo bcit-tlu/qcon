@@ -91,7 +91,7 @@ docker compose -f docker-compose.prod.yml up --build
 
 ## Deploying
 
-The site is deployed to Kubernetes via Flux CD (see `bcit-tlu/flux-fleet`). CI builds and publishes the OCI image and Helm chart to GHCR, then uploads `dist/` to the latest CDN channel on every push to `main`. Releases promote the same artifact to the stable channel; `dist/` is never committed.
+The site is deployed to Kubernetes via Flux CD (see `bcit-tlu/flux-fleet`). CI builds and publishes the OCI image and Helm chart to GHCR, then uploads `dist/` to the latest CDN channel on every push to `main`. Production builds use relative asset URLs so identical bytes can be promoted between CDN channels; deployment-time rewriting injects the channel-specific CDN host. Releases promote the same artifact to the stable channel; `dist/` is never committed.
 
 Before merging deployment-related changes, validate the chart and CDN rewrite behavior:
 
