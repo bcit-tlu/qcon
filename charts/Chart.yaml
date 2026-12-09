@@ -2,5 +2,5 @@ apiVersion: v2
 name: qcon
 description: QCon — static site served by nginx
 type: application
-version: 0.1.0 # x-release-please-version
-appVersion: "0.1.0" # x-release-please-version
+version: 3.0.0 # x-release-please-version
+appVersion: "3.0.0" # x-release-please-version

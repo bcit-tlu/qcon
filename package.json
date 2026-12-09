@@ -1,6 +1,6 @@
 {
   "name": "qcon",
-  "version": "3.0.0-beta",
+  "version": "3.0.0",
   "description": "Convert, edit, and export question libraries: Word (.docx) <-> QTI/SCORM (D2L Brightspace), entirely in the browser.",
   "license": "MPL-2.0",
   "type": "module",
